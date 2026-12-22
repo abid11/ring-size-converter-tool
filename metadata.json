@@ -1,0 +1,6 @@
+{
+  "name": "Ring Size Converter",
+  "description": "Free client-side ring size converter translating inches and millimeters (diameter or circumference) into US, UK, EU, and JP ring sizes with a true-to-scale printable sizer and full conversion chart.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

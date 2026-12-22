@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ring-size-converter-tool.vercel.app/sitemap.xml

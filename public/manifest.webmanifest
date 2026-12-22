@@ -1,0 +1,17 @@
+{
+  "name": "Ring Size Converter — Inches to US, UK & EU Ring Size",
+  "short_name": "Ring Sizer",
+  "description": "Convert inches or millimeters (circumference or diameter) to US, UK, EU, and JP ring sizes with a true-to-scale printable sizer.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#182230",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

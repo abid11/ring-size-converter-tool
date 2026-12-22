@@ -1,0 +1,143 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-ink: #111827;
+  --color-ink-muted: #4B5563;
+  --color-ink-subtle: #6B7280;
+  --color-canvas: #FFFFFF;
+  --color-surface: #F7F7F5;
+  --color-surface-warm: #FBF9F5;
+  --color-line: #E5E7EB;
+  --color-line-strong: #CBD2D9;
+  --color-brand: #182230;
+  --color-brand-hover: #243347;
+  --color-accent: #8A6534;
+  --color-accent-soft: #F5EFE4;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    background-color: var(--color-canvas);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+}
+
+/* Custom precision range slider */
+input[type="range"].precision-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 4px;
+  border-radius: 9999px;
+  background: var(--color-line-strong);
+  cursor: pointer;
+}
+
+input[type="range"].precision-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  background: var(--color-brand);
+  border: 3px solid #FFFFFF;
+  box-shadow: 0 1px 4px rgba(24, 34, 48, 0.3);
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+input[type="range"].precision-slider::-webkit-slider-thumb:hover {
+  background: var(--color-accent);
+  transform: scale(1.06);
+}
+
+input[type="range"].precision-slider::-moz-range-thumb {
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  background: var(--color-brand);
+  border: 3px solid #FFFFFF;
+  box-shadow: 0 1px 4px rgba(24, 34, 48, 0.3);
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+/* Print stylesheet — isolates the true-to-scale printable sizer at 1:1 mm dimensions */
+@page {
+  size: auto;
+  margin: 12mm;
+}
+
+@media print {
+  html, body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: auto !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .no-print,
+  header,
+  footer,
+  nav,
+  aside,
+  [role="dialog"],
+  .cookie-banner {
+    display: none !important;
+  }
+
+  .print-only-root {
+    display: block !important;
+  }
+
+  .printable-sizer {
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    background: #FFFFFF !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .printable-sizer-grid {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 10mm !important;
+    justify-content: flex-start !important;
+  }
+
+  .printable-card-box {
+    border-color: #000000 !important;
+    background: #FFFFFF !important;
+  }
+}
