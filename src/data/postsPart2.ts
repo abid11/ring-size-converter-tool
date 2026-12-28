@@ -11,8 +11,8 @@ export const POSTS_PART_2: BlogPost[] = [
       'When your measurement lands squarely between two half sizes, band width and knuckle shape decide the winner. Here is the exact decision checklist jewelers use.',
     category: 'Fit & Comfort',
     readTime: '6 min read',
-    publishedDate: '2026-02-15',
-    updatedDate: '2026-03-04',
+    publishedDate: '2026-12-25',
+    updatedDate: '2026-12-28',
     sections: [
       {
         heading: 'Why being between sizes is completely normal',
@@ -79,8 +79,8 @@ export const POSTS_PART_2: BlogPost[] = [
       'Wondering whether US 6, 7, or 10 is typical? Compare average adult ring sizes across regions and understand why population averages are only a starting guess.',
     category: 'Sizing Reference',
     readTime: '6 min read',
-    publishedDate: '2026-02-21',
-    updatedDate: '2026-03-04',
+    publishedDate: '2026-12-25',
+    updatedDate: '2026-12-28',
     sections: [
       {
         heading: 'Most common ring sizes for women and men',
@@ -148,8 +148,8 @@ export const POSTS_PART_2: BlogPost[] = [
       'A ring should glide on smoothly and take a gentle pause coming back over the knuckle. Use this practical checklist to tell a secure fit from one that is too tight or too loose.',
     category: 'Fit & Comfort',
     readTime: '6 min read',
-    publishedDate: '2026-02-28',
-    updatedDate: '2026-03-04',
+    publishedDate: '2026-12-26',
+    updatedDate: '2026-12-28',
     sections: [
       {
         heading: 'The golden standard for an everyday ring fit',
@@ -219,8 +219,8 @@ export const POSTS_PART_2: BlogPost[] = [
       'Planning a surprise proposal? Skip the risky guesses and learn the most reliable ways to capture an accurate measurement discreetly without tipping them off.',
     category: 'Gift & Surprise',
     readTime: '6 min read',
-    publishedDate: '2026-03-01',
-    updatedDate: '2026-03-04',
+    publishedDate: '2026-12-27',
+    updatedDate: '2026-12-28',
     sections: [
       {
         heading: 'Accuracy beats clever guesswork during a surprise',
@@ -282,8 +282,8 @@ export const POSTS_PART_2: BlogPost[] = [
       'A 2 mm solitaire and a 7 mm wedding band do not fit the same way even at identical stamp sizes. Use these pre-purchase checks to get engagement and wide bands right the first time.',
     category: 'Buying Guides',
     readTime: '6 min read',
-    publishedDate: '2026-03-03',
-    updatedDate: '2026-03-04',
+    publishedDate: '2026-12-28',
+    updatedDate: '2026-12-28',
     sections: [
       {
         heading: 'Why band width changes your true required ring size',

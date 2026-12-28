@@ -11,8 +11,8 @@ export const POSTS_PART_1: BlogPost[] = [
       'Avoid the common mistakes that throw home measurements off by two sizes. Learn the paper strip method, existing-ring diameter method, and the best time of day to measure.',
     category: 'Measuring Guides',
     readTime: '6 min read',
-    publishedDate: '2026-01-12',
-    updatedDate: '2026-03-04',
+    publishedDate: '2026-12-22',
+    updatedDate: '2026-12-28',
     sections: [
       {
         heading: 'Why home measurements often miss by a full size',
@@ -83,8 +83,8 @@ export const POSTS_PART_1: BlogPost[] = [
       'Why does a European size 54 equal a US 7, UK N 1/2, and JP 14? Learn the exact geometry behind every major regional ring sizing scale.',
     category: 'Conversion Charts',
     readTime: '7 min read',
-    publishedDate: '2026-01-19',
-    updatedDate: '2026-03-04',
+    publishedDate: '2026-12-22',
+    updatedDate: '2026-12-28',
     sections: [
       {
         heading: 'Every ring size scale describes the same circle',
@@ -157,8 +157,8 @@ export const POSTS_PART_1: BlogPost[] = [
       'Measuring with an imperial tape or ruler? Learn why fractions of an inch round aggressively and how to convert 0.68 in, 2.13 in, and other common inch readings accurately.',
     category: 'Unit Conversion',
     readTime: '6 min read',
-    publishedDate: '2026-01-27',
-    updatedDate: '2026-03-04',
+    publishedDate: '2026-12-23',
+    updatedDate: '2026-12-28',
     sections: [
       {
         heading: 'Why imperial rulers require extra precision',
@@ -233,8 +233,8 @@ export const POSTS_PART_1: BlogPost[] = [
       'Millimeters are the gold standard of ring sizing accuracy. Learn the simple mental shortcuts for turning mm measurements into EU, JP, US, and UK sizes on the spot.',
     category: 'Unit Conversion',
     readTime: '6 min read',
-    publishedDate: '2026-02-02',
-    updatedDate: '2026-03-04',
+    publishedDate: '2026-12-23',
+    updatedDate: '2026-12-28',
     sections: [
       {
         heading: 'Why jewelers prefer millimeters over inches or letters',
@@ -313,8 +313,8 @@ export const POSTS_PART_1: BlogPost[] = [
       'One hidden browser setting—Fit to Page—shrinks printable ring sizers by up to 8%. Learn the exact calibration checks to guarantee true 1:1 millimeter accuracy before matching a ring.',
     category: 'Printable Tools',
     readTime: '6 min read',
-    publishedDate: '2026-02-09',
-    updatedDate: '2026-03-04',
+    publishedDate: '2026-12-24',
+    updatedDate: '2026-12-28',
     sections: [
       {
         heading: 'Why printable ring sizers fail when scaling is left on Auto',
